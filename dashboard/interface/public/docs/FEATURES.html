@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Overview of Nexus modules and capabilities">
+ <meta name="theme-color" content="#0b1019">
+ <title>Features | Nexus Documentation</title>
+ <link rel="icon" href="/nexus-logo.webp" type="image/webp">
+ <link rel="stylesheet" href="/docs/documentation.css">
+</head>
+<body>
+ <a href="#main-content" class="skip-link">Skip to content</a>
+ <header class="docs-header"><div class="header-inner">
+  <a href="/docs/README.html" class="brand"><img src="/nexus-logo.webp" alt=""><strong>Nexus</strong><span>Documentation</span></a>
+  <a href="/home" class="dashboard-link">← Nexus home</a>
+ </div></header>
+ <div class="docs-layout">
+  <aside class="desktop-nav"><nav class="docs-nav" aria-label="Documentation pages"><div><p class="nav-label">Overview</p><ul><li><a href="/docs/README.html">Documentation</a></li><li><a href="/docs/FEATURES.html" aria-current="page">Features</a></li><li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li><li><a href="/docs/GAMEPLAY.html">Gameplay guide</a></li></ul></div><div><p class="nav-label">Reference</p><ul><li><a href="/docs/COMMANDS.html">Command reference</a></li><li><a href="/docs/VARIABLES.html">Message variables</a></li><li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li><li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li></ul></div><div><p class="nav-label">Release information</p><ul><li><a href="/docs/CHANGELOG.html">Release notes</a></li><li><a href="/docs/TEST_REPORT.html">Verification report</a></li></ul></div><div><p class="nav-label">Legal &amp; safety</p><ul><li><a href="/docs/TERMS.html">Terms of Service</a></li><li><a href="/docs/PRIVACY.html">Privacy Policy</a></li><li><a href="/docs/SECURITY.html">Security Policy</a></li></ul></div></nav></aside>
+  <details class="mobile-nav"><summary>Browse documentation</summary><nav class="docs-nav" aria-label="Documentation pages"><div><p class="nav-label">Overview</p><ul><li><a href="/docs/README.html">Documentation</a></li><li><a href="/docs/FEATURES.html" aria-current="page">Features</a></li><li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li><li><a href="/docs/GAMEPLAY.html">Gameplay guide</a></li></ul></div><div><p class="nav-label">Reference</p><ul><li><a href="/docs/COMMANDS.html">Command reference</a></li><li><a href="/docs/VARIABLES.html">Message variables</a></li><li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li><li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li></ul></div><div><p class="nav-label">Release information</p><ul><li><a href="/docs/CHANGELOG.html">Release notes</a></li><li><a href="/docs/TEST_REPORT.html">Verification report</a></li></ul></div><div><p class="nav-label">Legal &amp; safety</p><ul><li><a href="/docs/TERMS.html">Terms of Service</a></li><li><a href="/docs/PRIVACY.html">Privacy Policy</a></li><li><a href="/docs/SECURITY.html">Security Policy</a></li></ul></div></nav></details>
+  <main id="main-content">
+   <div class="breadcrumb"><a href="/docs/README.html">Documentation</a><span aria-hidden="true">/</span><span>Features</span></div>
+   <header class="doc-heading"><h1>Nexus feature guide</h1><div class="doc-meta"><span>Published <time datetime="2026-12-01">1 December 2026 (01/12/2026)</time></span><a href="mailto:ntgyt4996@gmail.com">ntgyt4996@gmail.com</a></div></header>
+   <details class="contents"><summary>On this page</summary><ul><li><a href="#community-and-server-management">Community and server
+management</a></li><li><a href="#moderation-and-event-logging">Moderation and event logging</a></li><li><a href="#security-and-recovery">Security and recovery</a></li><li><a href="#invite-tracker-and-growth">Invite Tracker and growth</a></li><li><a href="#leveling-and-community-engagement">Leveling and community
+engagement</a></li><li><a href="#economy-and-entertainment">Economy and entertainment</a></li><li><a href="#social-and-release-notifications">Social and release
+notifications</a></li><li><a href="#utilities-and-customization">Utilities and customization</a></li><li><a href="#related-documentation">Related documentation</a></li></ul></details>
+   <article><p>Nexus is a modular Discord application for community management,
+protection, member engagement and automation. This guide describes the
+V17.1.0 feature set. Server owners and authorized administrators can
+choose which modules to enable and tailor them to their community.</p>
+<h2 id="community-and-server-management">Community and server
+management</h2>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>What it provides</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Announcements</td>
+<td>Independent join, leave, ban, boost and role-reward messages;
+configured channels, templates and supported welcome images or direct
+messages</td>
+</tr>
+<tr class="even">
+<td>Tickets and forms</td>
+<td>Configurable support panels, ticket workflows and member forms</td>
+</tr>
+<tr class="odd">
+<td>Community tools</td>
+<td>Giveaways, polls, suggestions, calendar panels, starboard, birthdays
+and contextual actions</td>
+</tr>
+<tr class="even">
+<td>Messaging automation</td>
+<td>Autoresponders, command triggers, automatic threads, sticky messages
+and configured action rules</td>
+</tr>
+<tr class="odd">
+<td>Role management</td>
+<td>Self-assignment panels, automatic and role-triggered roles,
+temporary roles, persistent roles and automatic nicknames</td>
+</tr>
+<tr class="even">
+<td>Voice and server statistics</td>
+<td>Temporary voice channels, voice-linked text access, statistics
+channels and activity analytics</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="moderation-and-event-logging">Moderation and event logging</h2>
+<ul>
+<li><strong>Moderation:</strong> Staff authorization, available
+sanctions and reversals, reason presets, warning thresholds and case
+management.</li>
+<li><strong>Warning actions:</strong> Configure an action, warning count
+and duration where applicable; review the configured thresholds before
+enabling automatic enforcement.</li>
+<li><strong>Logging:</strong> Route supported categories or individual
+events to Discord channels. Clear an event's channel to disable it.
+Configure available delivery methods, ignored channels and roles,
+display options and moderation log routing.</li>
+<li><strong>Retention:</strong> Internal general event logs and message
+snapshots have fixed one-day expiry. Messages delivered to Discord and
+independently retained moderation cases are not automatically erased by
+that policy.</li>
+</ul>
+<p>See <a href="/docs/CONFIGURATION.html">configuration guide</a> for
+setup behavior.</p>
+<h2 id="security-and-recovery">Security and recovery</h2>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Module</th>
+<th>What it provides</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>General</td>
+<td>Security overview, shared quarantine role, main member/bot roles,
+moderator role and owner-managed security permits</td>
+</tr>
+<tr class="even">
+<td>Join Gate</td>
+<td>Configured checks for bot additions, unverified bots, missing
+avatars, suspicious accounts, advertising names, account age and
+username rules</td>
+</tr>
+<tr class="odd">
+<td>Verification</td>
+<td>Configurable verification target and DM challenge, failure action
+and duration; admission remains subject to applicable Join Gate
+checks</td>
+</tr>
+<tr class="even">
+<td>AutoMod</td>
+<td>Configurable moderation filters, heat/actions, native Discord
+AutoMod settings and exceptions</td>
+</tr>
+<tr class="odd">
+<td>Honeypot</td>
+<td>Dedicated trap channel, pinned warning, readiness checks, response
+controls, staff reporting and activity</td>
+</tr>
+<tr class="even">
+<td>Raid protection</td>
+<td>Join-rate and young-account-ratio detection, alerts and configured
+incident response</td>
+</tr>
+<tr class="odd">
+<td>Anti-Nuke</td>
+<td>Limits for destructive actions, protection for configured roles and
+available automatic quarantine controls</td>
+</tr>
+<tr class="even">
+<td>Lockdown</td>
+<td>Channel and role restrictions, join kick/ban modes and configured
+permission handling</td>
+</tr>
+<tr class="odd">
+<td>Backups</td>
+<td>Authorized backup and restoration workflows for supported server
+configuration</td>
+</tr>
+</tbody>
+</table>
+</div><p>Protection depends on Discord permissions, role hierarchy and
+information available to Nexus. Review high-impact actions and configure
+a reachable staff channel. Restore only from a known backup and verify
+what can be recovered. Refer to the <a href="/docs/SECURITY.html">Security Policy</a>.</p>
+<h2 id="invite-tracker-and-growth">Invite Tracker and growth</h2>
+<ul>
+<li>Independent plain-text join and leave messages, using source-aware
+templates for normal invites, vanity links, bots, missing permissions
+and unknown sources.</li>
+<li>Fake-account age and rejoin counting rules, configured exclusions,
+invite-create/delete routing and hidden leaderboard entries.</li>
+<li>Growth analytics, join sources, retention information, top invites
+and inviter rankings.</li>
+<li>Invite leaderboards with total, fake and left counts; available
+command options and periods are listed in the <a href="/docs/COMMANDS.html">command reference</a>.</li>
+</ul>
+<p>Invite attribution is best-effort and can be ambiguous if invite
+information is missing or several links change simultaneously. Counts
+reflect the available attribution and configured rules.</p>
+<h2 id="leveling-and-community-engagement">Leveling and community
+engagement</h2>
+<p>Members can earn experience through configured activity, view rank
+cards, and compare server XP rankings. Administrators can configure XP
+settings, reward roles and rank-card appearance. Users can use available
+personal rank-card controls without access to server administration.
+Economy, games and community rewards offer additional opt-in
+engagement.</p>
+<h2 id="economy-and-entertainment">Economy and entertainment</h2>
+<p>Nexus includes an internal virtual currency, wallets, banking,
+earning activities, periodic rewards, shop items, inventory and eligible
+role/perk purchases. Authorized controls can adjust balances as
+supported by the command and dashboard configuration.</p>
+<p>Enjoy solo puzzles, arcade challenges, head-to-head games, trivia,
+community-safe prompts, and supported fun commands. LoveCalc provides
+fictional compatibility scores with configurable score refresh, images
+and optional interaction controls.</p>
+<p>Virtual coins, entertainment outcomes and scores have no real-world
+monetary or predictive value. See <a href="/docs/GAMEPLAY.html">Gameplay
+guide</a>.</p>
+<h2 id="social-and-release-notifications">Social and release
+notifications</h2>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Provider</th>
+<th>Notifications and controls</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>YouTube</td>
+<td>Videos, Shorts and live notifications; source, destination,
+category, message and role settings</td>
+</tr>
+<tr class="even">
+<td>Reddit</td>
+<td>New submission notifications with keyword, score, age, NSFW and
+spoiler filtering</td>
+</tr>
+<tr class="odd">
+<td>Twitch</td>
+<td>Live-stream announcements, optional refresh, stream-end action,
+requirements and publishing</td>
+</tr>
+<tr class="even">
+<td>Artist releases</td>
+<td>Release notifications from supported Spotify, Apple Music/iTunes,
+SoundCloud and Deezer integrations; optional release timing</td>
+</tr>
+</tbody>
+</table>
+</div><p>Each feed uses its own configuration. Provider API access and
+availability determine whether searches and polling succeed.
+Notification timing is best-effort rather than an instant-delivery
+promise.</p>
+<h2 id="utilities-and-customization">Utilities and customization</h2>
+<ul>
+<li>Translation with preferred-language settings, explicit
+text-and-language selection and supported reply-based translation
+shortcuts.</li>
+<li>Utility commands for information, text, images and community
+interaction.</li>
+<li>Message, embed and supported component editors; card appearance,
+themes, emoji and image libraries.</li>
+<li>Discord sign-in, authorized server selection, feature panels, owner
+controls and appropriate draft or publish workflows.</li>
+</ul>
+<h2 id="related-documentation">Related documentation</h2>
+<ul>
+<li><a href="/docs/README.html">Documentation home</a></li>
+<li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li>
+<li><a href="/docs/COMMANDS.html">Command reference</a></li>
+<li><a href="/docs/GAMEPLAY.html">Gameplay guide</a></li>
+<li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li>
+<li><a href="/docs/VARIABLES.html">Message variables</a></li>
+<li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li>
+<li><a href="/docs/CHANGELOG.html">Release notes</a></li>
+</ul>
+</article>
+   <section class="contact-panel"><h2>Contact Nexus</h2><p>Questions, privacy requests or security reports: <a href="mailto:ntgyt4996@gmail.com">ntgyt4996@gmail.com</a>.</p></section>
+   <footer class="docs-footer"><span>Nexus · Documentation</span><a href="/docs/README.html">Documentation home</a></footer>
+  </main>
+ </div>
+</body>
+</html>

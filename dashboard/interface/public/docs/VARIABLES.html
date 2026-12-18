@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Supported message and template placeholders">
+ <meta name="theme-color" content="#0b1019">
+ <title>Message variables | Nexus Documentation</title>
+ <link rel="icon" href="/nexus-logo.webp" type="image/webp">
+ <link rel="stylesheet" href="/docs/documentation.css">
+</head>
+<body>
+ <a href="#main-content" class="skip-link">Skip to content</a>
+ <header class="docs-header"><div class="header-inner">
+  <a href="/docs/README.html" class="brand"><img src="/nexus-logo.webp" alt=""><strong>Nexus</strong><span>Documentation</span></a>
+  <a href="/home" class="dashboard-link">← Nexus home</a>
+ </div></header>
+ <div class="docs-layout">
+  <aside class="desktop-nav"><nav class="docs-nav" aria-label="Documentation pages"><div><p class="nav-label">Overview</p><ul><li><a href="/docs/README.html">Documentation</a></li><li><a href="/docs/FEATURES.html">Features</a></li><li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li><li><a href="/docs/GAMEPLAY.html">Gameplay guide</a></li></ul></div><div><p class="nav-label">Reference</p><ul><li><a href="/docs/COMMANDS.html">Command reference</a></li><li><a href="/docs/VARIABLES.html" aria-current="page">Message variables</a></li><li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li><li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li></ul></div><div><p class="nav-label">Release information</p><ul><li><a href="/docs/CHANGELOG.html">Release notes</a></li><li><a href="/docs/TEST_REPORT.html">Verification report</a></li></ul></div><div><p class="nav-label">Legal &amp; safety</p><ul><li><a href="/docs/TERMS.html">Terms of Service</a></li><li><a href="/docs/PRIVACY.html">Privacy Policy</a></li><li><a href="/docs/SECURITY.html">Security Policy</a></li></ul></div></nav></aside>
+  <details class="mobile-nav"><summary>Browse documentation</summary><nav class="docs-nav" aria-label="Documentation pages"><div><p class="nav-label">Overview</p><ul><li><a href="/docs/README.html">Documentation</a></li><li><a href="/docs/FEATURES.html">Features</a></li><li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li><li><a href="/docs/GAMEPLAY.html">Gameplay guide</a></li></ul></div><div><p class="nav-label">Reference</p><ul><li><a href="/docs/COMMANDS.html">Command reference</a></li><li><a href="/docs/VARIABLES.html" aria-current="page">Message variables</a></li><li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li><li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li></ul></div><div><p class="nav-label">Release information</p><ul><li><a href="/docs/CHANGELOG.html">Release notes</a></li><li><a href="/docs/TEST_REPORT.html">Verification report</a></li></ul></div><div><p class="nav-label">Legal &amp; safety</p><ul><li><a href="/docs/TERMS.html">Terms of Service</a></li><li><a href="/docs/PRIVACY.html">Privacy Policy</a></li><li><a href="/docs/SECURITY.html">Security Policy</a></li></ul></div></nav></details>
+  <main id="main-content">
+   <div class="breadcrumb"><a href="/docs/README.html">Documentation</a><span aria-hidden="true">/</span><span>Message variables</span></div>
+   <header class="doc-heading"><h1>Message variables</h1><div class="doc-meta"><span>Published <time datetime="2026-12-01">1 December 2026 (01/12/2026)</time></span><a href="mailto:ntgyt4996@gmail.com">ntgyt4996@gmail.com</a></div></header>
+   <details class="contents"><summary>On this page</summary><ul><li><a href="#standard-variables">Standard variables</a></li><li><a href="#social-feed-variables">Social feed variables</a></li><li><a href="#owner-only-extended-variables">Owner-only extended
+variables</a></li><li><a href="#related-documentation">Related documentation</a></li></ul></details>
+   <article><p>Use curly-brace tokens in supported Nexus message editors. Values
+depend on the event and template context; unavailable tokens may be
+empty. Role pings for social feeds require selected roles and the
+ping.roles token.</p>
+<h2 id="standard-variables">Standard variables</h2>
+<ul>
+<li><code>{actor.avatar}</code></li>
+<li><code>{actor.id}</code></li>
+<li><code>{actor.mention}</code></li>
+<li><code>{actor.name}</code></li>
+<li><code>{after.content}</code></li>
+<li><code>{age}</code></li>
+<li><code>{amount}</code></li>
+<li><code>{announcement.image}</code></li>
+<li><code>{args}</code></li>
+<li><code>{artist.name}</code></li>
+<li><code>{artist.url}</code></li>
+<li><code>{author.tag}</code></li>
+<li><code>{balance}</code></li>
+<li><code>{bank}</code></li>
+<li><code>{before.content}</code></li>
+<li><code>{birthday.user}</code></li>
+<li><code>{bot.avatar}</code></li>
+<li><code>{bot.name}</code></li>
+<li><code>{bot.ping}</code></li>
+<li><code>{case.id}</code></li>
+<li><code>{case_id}</code></li>
+<li><code>{channel.id}</code></li>
+<li><code>{channel.mention}</code></li>
+<li><code>{channel.name}</code></li>
+<li><code>{channel.title}</code></li>
+<li><code>{channel.url}</code></li>
+<li><code>{color.role}</code></li>
+<li><code>{command.name}</code></li>
+<li><code>{cooldown}</code></li>
+<li><code>{count}</code></li>
+<li><code>{creator.name}</code></li>
+<li><code>{currency}</code></li>
+<li><code>{date}</code></li>
+<li><code>{duration}</code></li>
+<li><code>{embed.title}</code></li>
+<li><code>{ends_at}</code></li>
+<li><code>{ends_relative}</code></li>
+<li><code>{event.channel}</code></li>
+<li><code>{event.description}</code></li>
+<li><code>{event.details}</code></li>
+<li><code>{event.reference}</code></li>
+<li><code>{event.time}</code></li>
+<li><code>{event.title}</code></li>
+<li><code>{event.type}</code></li>
+<li><code>{faction.name}</code></li>
+<li><code>{fine}</code></li>
+<li><code>{form.answer}</code></li>
+<li><code>{game.winner}</code></li>
+<li><code>{honeypot.channel}</code></li>
+<li><code>{honeypot.count}</code></li>
+<li><code>{host}</code></li>
+<li><code>{item.name}</code></li>
+<li><code>{item.price}</code></li>
+<li><code>{keyword}</code></li>
+<li><code>{level}</code></li>
+<li><code>{member.count}</code></li>
+<li><code>{message.content}</code></li>
+<li><code>{message.image}</code></li>
+<li><code>{message.link}</code></li>
+<li><code>{moderator.mention}</code></li>
+<li><code>{moderator.tag}</code></li>
+<li><code>{number}</code></li>
+<li><code>{panel.name}</code></li>
+<li><code>{percent}</code></li>
+<li><code>{ping.roles}</code></li>
+<li><code>{platform}</code></li>
+<li><code>{points}</code></li>
+<li><code>{post.author}</code></li>
+<li><code>{post.image}</code></li>
+<li><code>{post.score}</code></li>
+<li><code>{post.text}</code></li>
+<li><code>{post.title}</code></li>
+<li><code>{post.url}</code></li>
+<li><code>{prefix}</code></li>
+<li><code>{prize}</code></li>
+<li><code>{rank}</code></li>
+<li><code>{reason}</code></li>
+<li><code>{release.date}</code></li>
+<li><code>{release.image}</code></li>
+<li><code>{release.title}</code></li>
+<li><code>{release.url}</code></li>
+<li><code>{response}</code></li>
+<li><code>{response.author}</code></li>
+<li><code>{response.content}</code></li>
+<li><code>{response.description}</code></li>
+<li><code>{response.fields}</code></li>
+<li><code>{response.footer}</code></li>
+<li><code>{response.image}</code></li>
+<li><code>{response.text}</code></li>
+<li><code>{response.thumbnail}</code></li>
+<li><code>{response.title}</code></li>
+<li><code>{role.duration}</code></li>
+<li><code>{role.mention}</code></li>
+<li><code>{role.name}</code></li>
+<li><code>{server.boosts}</code></li>
+<li><code>{server.icon}</code></li>
+<li><code>{server.id}</code></li>
+<li><code>{server.memberCount}</code></li>
+<li><code>{server.member_count}</code></li>
+<li><code>{server.member_count.ordinal}</code></li>
+<li><code>{server.member_count_ordinal}</code></li>
+<li><code>{server.name}</code></li>
+<li><code>{server.onlineCount}</code></li>
+<li><code>{server.tag}</code></li>
+<li><code>{server_count}</code></li>
+<li><code>{slowmode.delay}</code></li>
+<li><code>{star.count}</code></li>
+<li><code>{star.emoji}</code></li>
+<li><code>{stars}</code></li>
+<li><code>{stat.value}</code></li>
+<li><code>{stock}</code></li>
+<li><code>{stream.game.name}</code></li>
+<li><code>{stream.language}</code></li>
+<li><code>{stream.thumbnail}</code></li>
+<li><code>{stream.title}</code></li>
+<li><code>{stream.url}</code></li>
+<li><code>{stream.viewers}</code></li>
+<li><code>{subreddit.name}</code></li>
+<li><code>{subreddit.url}</code></li>
+<li><code>{tag.name}</code></li>
+<li><code>{target.avatar}</code></li>
+<li><code>{target.id}</code></li>
+<li><code>{target.mention}</code></li>
+<li><code>{target.name}</code></li>
+<li><code>{thread.name}</code></li>
+<li><code>{ticket.closer}</code></li>
+<li><code>{ticket.closer_id}</code></li>
+<li><code>{ticket.id}</code></li>
+<li><code>{ticket.number}</code></li>
+<li><code>{ticket.opener}</code></li>
+<li><code>{ticket.reason}</code></li>
+<li><code>{time}</code></li>
+<li><code>{title}</code></li>
+<li><code>{trigger}</code></li>
+<li><code>{url}</code></li>
+<li><code>{user}</code></li>
+<li><code>{user.avatar}</code></li>
+<li><code>{user.created_at}</code></li>
+<li><code>{user.display_name}</code></li>
+<li><code>{user.id}</code></li>
+<li><code>{user.mention}</code></li>
+<li><code>{user.nick}</code></li>
+<li><code>{user.tag}</code></li>
+<li><code>{user.username}</code></li>
+<li><code>{user1}</code></li>
+<li><code>{user2}</code></li>
+<li><code>{user_count}</code></li>
+<li><code>{vc.name}</code></li>
+<li><code>{video.category}</code></li>
+<li><code>{video.scheduled}</code></li>
+<li><code>{video.thumbnail}</code></li>
+<li><code>{video.title}</code></li>
+<li><code>{video.url}</code></li>
+<li><code>{violation.type}</code></li>
+<li><code>{wallet}</code></li>
+<li><code>{warns.count}</code></li>
+<li><code>{winners}</code></li>
+<li><code>{xp}</code></li>
+</ul>
+<h2 id="social-feed-variables">Social feed variables</h2>
+<ul>
+<li><code>{platform}</code></li>
+<li><code>{creator.name}</code></li>
+<li><code>{title}</code></li>
+<li><code>{url}</code></li>
+<li><code>{artist.name}</code></li>
+<li><code>{artist.url}</code></li>
+<li><code>{release.title}</code></li>
+<li><code>{release.url}</code></li>
+<li><code>{release.date}</code></li>
+<li><code>{release.image}</code></li>
+<li><code>{ping.roles}</code></li>
+<li><code>{channel.title}</code></li>
+<li><code>{channel.url}</code></li>
+<li><code>{video.title}</code></li>
+<li><code>{video.url}</code></li>
+<li><code>{video.thumbnail}</code></li>
+<li><code>{video.category}</code></li>
+<li><code>{video.scheduled}</code></li>
+<li><code>{stream.title}</code></li>
+<li><code>{stream.url}</code></li>
+<li><code>{stream.thumbnail}</code></li>
+<li><code>{stream.game.name}</code></li>
+<li><code>{stream.viewers}</code></li>
+<li><code>{stream.language}</code></li>
+<li><code>{subreddit.name}</code></li>
+<li><code>{subreddit.url}</code></li>
+<li><code>{post.title}</code></li>
+<li><code>{post.url}</code></li>
+<li><code>{post.text}</code></li>
+<li><code>{post.score}</code></li>
+<li><code>{post.author}</code></li>
+<li><code>{post.image}</code></li>
+</ul>
+<h2 id="owner-only-extended-variables">Owner-only extended
+variables</h2>
+<ul>
+<li><code>{actor}</code></li>
+<li><code>{actor.avatar}</code></li>
+<li><code>{actor.display_name}</code></li>
+<li><code>{actor.id}</code></li>
+<li><code>{actor.mention}</code></li>
+<li><code>{actor.username}</code></li>
+<li><code>{argument.text}</code></li>
+<li><code>{bot.avatar}</code></li>
+<li><code>{bot.id}</code></li>
+<li><code>{bot.mention}</code></li>
+<li><code>{bot.name}</code></li>
+<li><code>{bot.prefix}</code></li>
+<li><code>{bot.version}</code></li>
+<li><code>{case.id}</code></li>
+<li><code>{case.reason}</code></li>
+<li><code>{channel}</code></li>
+<li><code>{channel.category}</code></li>
+<li><code>{channel.created_at}</code></li>
+<li><code>{channel.id}</code></li>
+<li><code>{channel.mention}</code></li>
+<li><code>{channel.name}</code></li>
+<li><code>{channel.nsfw}</code></li>
+<li><code>{channel.slowmode}</code></li>
+<li><code>{channel.topic}</code></li>
+<li><code>{channel.type}</code></li>
+<li><code>{command.arguments}</code></li>
+<li><code>{command.category}</code></li>
+<li><code>{command.description}</code></li>
+<li><code>{command.error}</code></li>
+<li><code>{command.executor}</code></li>
+<li><code>{command.id}</code></li>
+<li><code>{command.name}</code></li>
+<li><code>{command.prefix}</code></li>
+<li><code>{command.response_time}</code></li>
+<li><code>{command.result}</code></li>
+<li><code>{command.target}</code></li>
+<li><code>{event.changes}</code></li>
+<li><code>{event.name}</code></li>
+<li><code>{event.type}</code></li>
+<li><code>{executor}</code></li>
+<li><code>{executor.avatar}</code></li>
+<li><code>{executor.id}</code></li>
+<li><code>{executor.mention}</code></li>
+<li><code>{executor.username}</code></li>
+<li><code>{guild.banner}</code></li>
+<li><code>{guild.boost_count}</code></li>
+<li><code>{guild.boost_level}</code></li>
+<li><code>{guild.bot_count}</code></li>
+<li><code>{guild.channel_count}</code></li>
+<li><code>{guild.created_at}</code></li>
+<li><code>{guild.description}</code></li>
+<li><code>{guild.human_count}</code></li>
+<li><code>{guild.icon}</code></li>
+<li><code>{guild.id}</code></li>
+<li><code>{guild.member_count}</code></li>
+<li><code>{guild.name}</code></li>
+<li><code>{guild.owner}</code></li>
+<li><code>{guild.owner.id}</code></li>
+<li><code>{guild.owner.mention}</code></li>
+<li><code>{guild.role_count}</code></li>
+<li><code>{inviter.id}</code></li>
+<li><code>{inviter.name}</code></li>
+<li><code>{links.commands}</code></li>
+<li><code>{links.dashboard}</code></li>
+<li><code>{links.support}</code></li>
+<li><code>{message.after}</code></li>
+<li><code>{message.attachment_count}</code></li>
+<li><code>{message.attachments}</code></li>
+<li><code>{message.author}</code></li>
+<li><code>{message.author.avatar}</code></li>
+<li><code>{message.author.id}</code></li>
+<li><code>{message.author.mention}</code></li>
+<li><code>{message.before}</code></li>
+<li><code>{message.channel}</code></li>
+<li><code>{message.content}</code></li>
+<li><code>{message.created_at}</code></li>
+<li><code>{message.deleted_at}</code></li>
+<li><code>{message.deleted_count}</code></li>
+<li><code>{message.edited_at}</code></li>
+<li><code>{message.id}</code></li>
+<li><code>{message.jump_url}</code></li>
+<li><code>{moderation.action}</code></li>
+<li><code>{moderation.duration}</code></li>
+<li><code>{moderation.reason}</code></li>
+<li><code>{moderation.warning_count}</code></li>
+<li><code>{moderator}</code></li>
+<li><code>{moderator.avatar}</code></li>
+<li><code>{moderator.id}</code></li>
+<li><code>{moderator.mention}</code></li>
+<li><code>{moderator.username}</code></li>
+<li><code>{role}</code></li>
+<li><code>{role.added}</code></li>
+<li><code>{role.after.name}</code></li>
+<li><code>{role.before.name}</code></li>
+<li><code>{role.color}</code></li>
+<li><code>{role.created_at}</code></li>
+<li><code>{role.id}</code></li>
+<li><code>{role.member_count}</code></li>
+<li><code>{role.mention}</code></li>
+<li><code>{role.name}</code></li>
+<li><code>{role.permissions}</code></li>
+<li><code>{role.position}</code></li>
+<li><code>{role.removed}</code></li>
+<li><code>{target}</code></li>
+<li><code>{target.avatar}</code></li>
+<li><code>{target.display_name}</code></li>
+<li><code>{target.id}</code></li>
+<li><code>{target.mention}</code></li>
+<li><code>{target.username}</code></li>
+<li><code>{timestamp}</code></li>
+<li><code>{timestamp.relative}</code></li>
+<li><code>{timestamp.unix}</code></li>
+<li><code>{user.account_age}</code></li>
+<li><code>{user.avatar}</code></li>
+<li><code>{user.banner}</code></li>
+<li><code>{user.created_at}</code></li>
+<li><code>{user.display_name}</code></li>
+<li><code>{user.highest_role}</code></li>
+<li><code>{user.id}</code></li>
+<li><code>{user.is_bot}</code></li>
+<li><code>{user.joined_at}</code></li>
+<li><code>{user.mention}</code></li>
+<li><code>{user.nickname}</code></li>
+<li><code>{user.permissions}</code></li>
+<li><code>{user.role_count}</code></li>
+<li><code>{user.roles}</code></li>
+<li><code>{user.username}</code></li>
+<li><code>{workflow.choice}</code></li>
+<li><code>{workflow.name}</code></li>
+</ul>
+<h2 id="related-documentation">Related documentation</h2>
+<ul>
+<li><a href="/docs/README.html">Documentation home</a></li>
+<li><a href="/docs/COMMANDS.html">Command reference</a></li>
+<li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li>
+<li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li>
+<li><a href="/docs/FEATURES.html">Features</a></li>
+</ul>
+</article>
+   <section class="contact-panel"><h2>Contact Nexus</h2><p>Questions, privacy requests or security reports: <a href="mailto:ntgyt4996@gmail.com">ntgyt4996@gmail.com</a>.</p></section>
+   <footer class="docs-footer"><span>Nexus · Documentation</span><a href="/docs/README.html">Documentation home</a></footer>
+  </main>
+ </div>
+</body>
+</html>

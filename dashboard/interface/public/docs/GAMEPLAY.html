@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Games, entertainment and virtual economy">
+ <meta name="theme-color" content="#0b1019">
+ <title>Gameplay guide | Nexus Documentation</title>
+ <link rel="icon" href="/nexus-logo.webp" type="image/webp">
+ <link rel="stylesheet" href="/docs/documentation.css">
+</head>
+<body>
+ <a href="#main-content" class="skip-link">Skip to content</a>
+ <header class="docs-header"><div class="header-inner">
+  <a href="/docs/README.html" class="brand"><img src="/nexus-logo.webp" alt=""><strong>Nexus</strong><span>Documentation</span></a>
+  <a href="/home" class="dashboard-link">← Nexus home</a>
+ </div></header>
+ <div class="docs-layout">
+  <aside class="desktop-nav"><nav class="docs-nav" aria-label="Documentation pages"><div><p class="nav-label">Overview</p><ul><li><a href="/docs/README.html">Documentation</a></li><li><a href="/docs/FEATURES.html">Features</a></li><li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li><li><a href="/docs/GAMEPLAY.html" aria-current="page">Gameplay guide</a></li></ul></div><div><p class="nav-label">Reference</p><ul><li><a href="/docs/COMMANDS.html">Command reference</a></li><li><a href="/docs/VARIABLES.html">Message variables</a></li><li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li><li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li></ul></div><div><p class="nav-label">Release information</p><ul><li><a href="/docs/CHANGELOG.html">Release notes</a></li><li><a href="/docs/TEST_REPORT.html">Verification report</a></li></ul></div><div><p class="nav-label">Legal &amp; safety</p><ul><li><a href="/docs/TERMS.html">Terms of Service</a></li><li><a href="/docs/PRIVACY.html">Privacy Policy</a></li><li><a href="/docs/SECURITY.html">Security Policy</a></li></ul></div></nav></aside>
+  <details class="mobile-nav"><summary>Browse documentation</summary><nav class="docs-nav" aria-label="Documentation pages"><div><p class="nav-label">Overview</p><ul><li><a href="/docs/README.html">Documentation</a></li><li><a href="/docs/FEATURES.html">Features</a></li><li><a href="/docs/CONFIGURATION.html">Configuration guide</a></li><li><a href="/docs/GAMEPLAY.html" aria-current="page">Gameplay guide</a></li></ul></div><div><p class="nav-label">Reference</p><ul><li><a href="/docs/COMMANDS.html">Command reference</a></li><li><a href="/docs/VARIABLES.html">Message variables</a></li><li><a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a></li><li><a href="/docs/DEPLOYMENT.html">Service requirements</a></li></ul></div><div><p class="nav-label">Release information</p><ul><li><a href="/docs/CHANGELOG.html">Release notes</a></li><li><a href="/docs/TEST_REPORT.html">Verification report</a></li></ul></div><div><p class="nav-label">Legal &amp; safety</p><ul><li><a href="/docs/TERMS.html">Terms of Service</a></li><li><a href="/docs/PRIVACY.html">Privacy Policy</a></li><li><a href="/docs/SECURITY.html">Security Policy</a></li></ul></div></nav></details>
+  <main id="main-content">
+   <div class="breadcrumb"><a href="/docs/README.html">Documentation</a><span aria-hidden="true">/</span><span>Gameplay guide</span></div>
+   <header class="doc-heading"><h1>Nexus gameplay guide</h1><div class="doc-meta"><span>Published <time datetime="2026-12-01">1 December 2026 (01/12/2026)</time></span><a href="mailto:ntgyt4996@gmail.com">ntgyt4996@gmail.com</a></div></header>
+   <details class="contents"><summary>On this page</summary><ul><li><a href="#playing-games">Playing games</a></li><li><a href="#solo-puzzles-and-knowledge-games">Solo puzzles and knowledge
+games</a></li><li><a href="#interactive-and-multiplayer-games">Interactive and multiplayer
+games</a></li><li><a href="#arcade">Arcade</a></li><li><a href="#scores-and-competition">Scores and competition</a></li><li><a href="#virtual-economy">Virtual economy</a></li><li><a href="#fun-commands-and-consent">Fun commands and consent</a></li><li><a href="#server-configuration">Server configuration</a></li><li><a href="#fair-play-and-support">Fair play and support</a></li></ul></details>
+   <article><p>Nexus offers interactive games, puzzles, entertainment and a virtual
+server economy. The experiences below are designed for Discord
+communities. Their availability depends on the server's enabled modules,
+channel access and command policy.</p>
+<h2 id="playing-games">Playing games</h2>
+<p>Use Discord's slash-command picker to choose a game and its options.
+Follow the buttons, menus or answer prompts in the game message. Start a
+fresh round if the current one expires. In multiplayer games, choose
+another human member of the same server and wait for their acceptance or
+first accepting move, as presented by the game. Only the intended
+participants can use the round's controls.</p>
+<h2 id="solo-puzzles-and-knowledge-games">Solo puzzles and knowledge
+games</h2>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Game</th>
+<th>Command</th>
+<th>How to play</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trivia</td>
+<td><code>/trivia</code></td>
+<td>Answer a general-knowledge question. An optional answer can submit
+to an active round.</td>
+</tr>
+<tr class="even">
+<td>Word Guess</td>
+<td><code>/wordguess</code></td>
+<td>Solve a word from the clue. The standalone puzzle allows four
+attempts.</td>
+</tr>
+<tr class="odd">
+<td>Riddle</td>
+<td><code>/riddle</code></td>
+<td>Solve the presented riddle within the available attempts.</td>
+</tr>
+<tr class="even">
+<td>Hangman</td>
+<td><code>/game hangman</code> or <code>/hangman</code></td>
+<td>Guess letters or the whole word; the puzzle begins with six
+attempts.</td>
+</tr>
+<tr class="odd">
+<td>Scramble</td>
+<td><code>/game puzzle game:scramble</code></td>
+<td>Restore a scrambled word.</td>
+</tr>
+<tr class="even">
+<td>Number Guess</td>
+<td><code>/game puzzle game:number</code></td>
+<td>Predict a hidden integer from 1 to 100.</td>
+</tr>
+<tr class="odd">
+<td>Math</td>
+<td><code>/game puzzle game:math</code></td>
+<td>Solve the generated calculation.</td>
+</tr>
+<tr class="even">
+<td>Higher or Lower</td>
+<td><code>/game puzzle game:higher-lower</code></td>
+<td>Predict whether the hidden number is higher, lower or equal.</td>
+</tr>
+<tr class="odd">
+<td>Memory</td>
+<td><code>/game puzzle game:memory</code></td>
+<td>Memorize the displayed digits before they disappear and enter the
+remembered sequence.</td>
+</tr>
+<tr class="even">
+<td>Typing</td>
+<td><code>/game puzzle game:typing</code></td>
+<td>Repeat the displayed phrase.</td>
+</tr>
+<tr class="odd">
+<td>Daily Trivia</td>
+<td><code>/game puzzle game:daily</code></td>
+<td>Answer the daily general-knowledge prompt.</td>
+</tr>
+<tr class="even">
+<td>Truth or Dare</td>
+<td><code>/td</code></td>
+<td>Select a truth or harmless dare; you may skip a prompt.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="interactive-and-multiplayer-games">Interactive and multiplayer
+games</h2>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Game</th>
+<th>Command</th>
+<th>Objective</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tic-Tac-Toe</td>
+<td><code>/game tictactoe user:&lt;member&gt;</code></td>
+<td>Accept the challenge and align three marks before the other
+player.</td>
+</tr>
+<tr class="even">
+<td>Connect Four</td>
+<td><code>/game connect4 user:&lt;member&gt;</code></td>
+<td>Choose columns and align four pieces on the shared board.</td>
+</tr>
+<tr class="odd">
+<td>Rock Paper Scissors</td>
+<td><code>/game rps</code></td>
+<td>Choose a move against Nexus or select a human opponent using the
+user option.</td>
+</tr>
+<tr class="even">
+<td>Guess the Character</td>
+<td><code>/game guess</code></td>
+<td>Identify the anime character based on the available image clue.</td>
+</tr>
+<tr class="odd">
+<td>Guess the Album</td>
+<td><code>/game album</code></td>
+<td>Identify the album from a clue or cover when available.</td>
+</tr>
+<tr class="even">
+<td>One Piece Wordle</td>
+<td><code>/game wordle</code></td>
+<td>Guess a five-letter character name with color feedback; six
+attempts, one daily round per member in the server (UTC).</td>
+</tr>
+<tr class="odd">
+<td>One Piece Quiz</td>
+<td><code>/game onepiece-quiz</code></td>
+<td>Answer questions about the series.</td>
+</tr>
+<tr class="even">
+<td>Bomb Party</td>
+<td><code>/game bombparty</code></td>
+<td>Enter an eligible English word containing the displayed syllable. A
+round uses a 30-second answer window.</td>
+</tr>
+<tr class="odd">
+<td>Spell Race</td>
+<td><code>/game spellrace</code></td>
+<td>Type the displayed word correctly before the opponent.</td>
+</tr>
+<tr class="even">
+<td>Minesweeper</td>
+<td><code>/game minesweeper</code></td>
+<td>Reveal twelve safe tiles on a 4 × 4 board without hitting four
+hidden mines.</td>
+</tr>
+<tr class="odd">
+<td>Bingo</td>
+<td><code>/game bingo</code></td>
+<td>Complete a row, column or diagonal on a 3 × 3 number board.</td>
+</tr>
+<tr class="even">
+<td>Elimination</td>
+<td><code>/game elimination user:&lt;member&gt;</code></td>
+<td>Both players ready up for a fictional random knockout result,
+without weapons or stakes.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Where the command offers the optional <code>user</code> argument,
+select an opponent to challenge or omit it to play alone. An image or
+music provider may be unavailable; retry provider-dependent games later
+if they cannot load. For current options, consult the <a href="/docs/COMMANDS.html">command reference</a>.</p>
+<h2 id="arcade">Arcade</h2>
+<p>Start an arcade round with <code>/arcade</code> and choose one of the
+available games.</p>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Choice</th>
+<th>Objective and controls</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>2048</code></td>
+<td>Move number tiles with direction buttons and merge matching
+values.</td>
+</tr>
+<tr class="even">
+<td><code>snake</code></td>
+<td>Move the snake using direction buttons, collect food and avoid
+collisions.</td>
+</tr>
+<tr class="odd">
+<td><code>battleship</code></td>
+<td>Select grid coordinates to locate six hidden ship cells within
+fourteen shots.</td>
+</tr>
+<tr class="even">
+<td><code>reaction</code></td>
+<td>Wait for the GO prompt and tap. The displayed time includes network
+latency.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Arcade rounds use interactive Discord messages. Use the most recent
+controls, not old copies after a move.</p>
+<h2 id="scores-and-competition">Scores and competition</h2>
+<p>Use <code>/game score</code> with the game option to view the
+available game scores and rankings. Scores are separate from server XP.
+Use <code>/rank</code> for your leveling card and
+<code>/leaderboard</code> for supported overall or time-based XP
+rankings. Invite competition has its own invite-tracker totals and
+leaderboard.</p>
+<h2 id="virtual-economy">Virtual economy</h2>
+<div class="table-scroll" role="region" aria-label="Documentation table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th>Commands</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wallet and rewards</td>
+<td><code>/balance</code>, <code>/work</code>, <code>/daily</code>,
+<code>/weekly</code>, <code>/monthly</code>, <code>/streak</code></td>
+</tr>
+<tr class="even">
+<td>Transfers and bank</td>
+<td><code>/give</code>, <code>/bank deposit</code>,
+<code>/bank withdraw</code>, <code>/bank richlist</code></td>
+</tr>
+<tr class="odd">
+<td>Shop and inventory</td>
+<td><code>/shop</code>, <code>/inventory</code>, <code>/item buy</code>,
+<code>/item refund</code>, <code>/item use</code>,
+<code>/item info</code></td>
+</tr>
+<tr class="even">
+<td>Fictional earning activities</td>
+<td><code>/crime</code>, <code>/steal</code>, <code>/beg</code>,
+<code>/dig</code></td>
+</tr>
+<tr class="odd">
+<td>Chance-based entertainment</td>
+<td><code>/coinflip</code>, <code>/bet</code>, <code>/blackjack</code>,
+<code>/snakeeyes</code>, <code>/cups</code></td>
+</tr>
+</tbody>
+</table>
+</div><p>Any currency used here is virtual and is neither money nor redeemable
+for cash. Some simulated activities can reduce a virtual balance; free
+variants are available for certain activities. Server configuration
+governs available rewards, inventory, shop eligibility and transaction
+controls. Check the displayed cost or outcome before confirming an
+action.</p>
+<h2 id="fun-commands-and-consent">Fun commands and consent</h2>
+<p>Try magic 8-ball, jokes, compliments, memes, color utilities, name
+mixing, and other supported entertainment commands. LoveCalc scores are
+fictional rather than actual relationship assessments. Proposal controls
+use the existing consent-based relationship workflow. Opt-in
+interactions, including personal roast preferences, must respect the
+other member and applicable server guidelines.</p>
+<h2 id="server-configuration">Server configuration</h2>
+<p>Administrators may enable or disable the Games module, restrict
+gameplay to selected channels, disable individual titles and configure
+the available anime series. Free chance simulations have their own
+setting. Economy and other community utilities are configured
+separately. Keep the permissions required for messages and interactions
+available in designated game channels.</p>
+<h2 id="fair-play-and-support">Fair play and support</h2>
+<p>Do not exploit interactions, automate rewards, manipulate game state
+or harass others through entertainment features. Respect server rules.
+Expired controls, simultaneous moves and provider failures can require a
+new round. For technical issues, include the game name, server and
+relevant message identifier when contacting <a href="mailto:ntgyt4996@gmail.com"><span>ntgyt4996@gmail.com</span></a>.</p>
+<p>See <a href="/docs/README.html">Documentation home</a>, <a href="/docs/FEATURES.html">Features</a>, <a href="/docs/SETTINGS_REFERENCE.html">Settings reference</a>, <a href="/docs/TERMS.html">Terms of Service</a> and <a href="/docs/PRIVACY.html">Privacy Policy</a>.</p>
+</article>
+   <section class="contact-panel"><h2>Contact Nexus</h2><p>Questions, privacy requests or security reports: <a href="mailto:ntgyt4996@gmail.com">ntgyt4996@gmail.com</a>.</p></section>
+   <footer class="docs-footer"><span>Nexus · Documentation</span><a href="/docs/README.html">Documentation home</a></footer>
+  </main>
+ </div>
+</body>
+</html>
